@@ -1,0 +1,6 @@
+Model,MAE,RMSE,MAPE (%),WAPE (%),Peak Capture (%),Total Error (%)
+Gradient Boosting Regressor,1375.07,1829.71,732.87,87.2,100.0,84.95
+Naive Baseline (Hourly),1387.78,1826.75,716.13,88.0,100.0,84.84
+Exponential Smoothing,1398.02,1844.69,726.41,88.65,100.0,86.1
+Random Forest Regressor,1402.52,1869.27,750.14,88.94,50.0,87.39
+Moving Average (w=3),1422.74,1918.44,784.57,90.22,100.0,88.95
